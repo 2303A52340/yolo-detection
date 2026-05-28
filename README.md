@@ -43,8 +43,6 @@ pip install -r requirements.txt
 uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-✅ Backend runs at: http://localhost:8000  
-✅ API docs at: http://localhost:8000/docs
 
 ### 2. Frontend Setup
 
@@ -58,7 +56,7 @@ npm install
 npm run dev
 ```
 
-✅ App opens at: http://localhost:5173
+✅ App opens at: http://localhost:5173](https://thunderous-pony-0b2784.netlify.app/)
 
 ---
 
