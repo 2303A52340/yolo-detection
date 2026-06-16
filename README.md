@@ -56,7 +56,7 @@ npm install
 npm run dev
 ```
 
-✅ App opens at: http://localhost:5173](https://thunderous-pony-0b2784.netlify.app/)
+✅ App opens at: https://thunderous-pony-0b2784.netlify.app/
 
 ---
 
